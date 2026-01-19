@@ -1,0 +1,21 @@
+# Python
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Large files
+*.dll
+*.exe
+*.pth
+*.bin
